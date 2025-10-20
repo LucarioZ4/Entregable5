@@ -1,0 +1,30 @@
+CREATE TABLE `Estudiantes`(
+    `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `nombre` VARCHAR(50) NOT NULL,
+    `edad` INT NOT NULL,
+    `ciudad` VARCHAR(50) NOT NULL
+);
+
+INSERT INTO Estudiantes( nombre,edad,ciudad ) VALUES
+("Gladston Huffington",24 , "Valledupar"),
+("Stephany Zedan", 30, "Valledupar"),
+("Christ-son Huffington", 22, "Valledupar"),
+("Juan Montero", 32, "Valledupar"),
+("Sergio Quiroz", 29, "Chiriguana"),
+("Rey Cantillo", 29, "Canada");
+
+SELECT * FROM Estudiantes
+WHERE LOWER (ciudad) = 'Valledupar';
+
+SELECT * FROM Estudiantes
+WHERE edad >= 40;
+
+SELECT * FROM Estudiantes
+WHERE LOWER (ciudad) = 'Chiriguana';
+
+SELECT * FROM Estudiantes
+WHERE LOWER (ciudad) = 'Canada';
+
+SELECT ciudad, COUNT(*) AS total
+FROM Estudiantes
+GROUP BY ciudad;

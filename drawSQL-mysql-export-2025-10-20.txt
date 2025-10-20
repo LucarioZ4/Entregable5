@@ -1,0 +1,6 @@
+CREATE TABLE `table_1`(
+    `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `nombre` VARCHAR(50) NOT NULL,
+    `edad` INT NOT NULL,
+    `ciudad` VARCHAR(50) NOT NULL
+);
